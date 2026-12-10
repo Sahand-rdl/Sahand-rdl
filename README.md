@@ -21,7 +21,7 @@ Currently working on two fronts: pushing agentic AI into industrial software dev
 
 ## Stack
 
-- **AI / ML & Data:** PyTorch · Hugging Face · LangGraph · LangChain · scikit-learn · NumPy · pandas · ChromaDB
+- **AI / ML & Data:** PyTorch · Hugging Face · LangGraph · LangChain · scikit-learn · NumPy · pandas · ChromaDB · MCP
 - **Backend & Systems:** Python · FastAPI · C# (.NET) · C/C++ · Docker · SLURM · Linux · SQL
 - **Frontend:** TypeScript · React · Tailwind CSS · Vite
 - **Tooling & Infra:** Git · Bash · uv / Conda · Siemens NX Open
@@ -39,7 +39,7 @@ Currently working on two fronts: pushing agentic AI into industrial software dev
 ## Projects
 
 - **[NeuroSymbolic-Insurance-Evaluator](https://github.com/Sahand-rdl/NeuroSymbolic-Insurance-Evaluator)**: 🏆 *(Top 4% Worldwide / #2 Germany @ HackerRank Hackathon)*: A production-grade multi-modal evaluation engine. Uses Claude 4.6 Sonnet grounded by deterministic Python rules (Neuro-Symbolic architecture) to catch insurance fraud, featuring an `asyncio.Semaphore` layer for high-throughput API batching and local SQLite caching.
-- **[Ghost-Data-Detector](https://github.com/Sahand-rdl/ghost-data-audit)**: 🥉 *(Top 8% Worldwide / Bronze Winner @ HackerRank Orchestrate)*: A multi-modal deletion-audit agent that verifies whether personal data was truly deleted across logs, SQLite snapshots, JSON records, and screenshots/PDFs. Pairs 'claude-haiku-5-5' (intent) and 'claude-sonnet-5-5' (vision transcription) with a deterministic, zero-dependency python stdlib engine ('model classifies, code decides") and SHA-256 disk caching-achieving 100% status/sequence accuracy and 0.950 step F1 on public samples with byte-identical reruns across 518 requests.
+- **[ghost-data-audit](https://github.com/Sahand-rdl/ghost-data-audit)**: 🥉 *(Top 8% Worldwide / Bronze Winner @ HackerRank Orchestrate)*: A multi-modal deletion-audit agent that verifies whether personal data was truly deleted across logs, SQLite snapshots, JSON records, and screenshots/PDFs. Pairs 'claude-haiku-5-5' (intent) and 'claude-sonnet-5-5' (vision transcription) with a deterministic, zero-dependency python stdlib engine ('model classifies, code decides") and SHA-256 disk caching-achieving 100% status/sequence accuracy and 0.950 step F1 on public samples with byte-identical reruns across 518 requests.
 - **[Message-Notifier](https://github.com/Sahand-rdl/Message-Notifier)**: 🥉 *(Top 10% Worldwide / Bronze Winner @ HackerRank Orchestrate)*: A multi-modal AI notification routing engine for WhatsApp. Implements a two-phase Neuro-Symbolic pipeline (Claude Sonnet + Whisper for multi-modal perception; deterministic Python rule engine for routing) achieving 96.67% action accuracy with resumable batch processing.
 - **[Artifaix](https://github.com/Sahand-rdl/Artifaix)**: AI-powered research management platform with iterative LLM feedback loops, MapReduce document processing, vector search, and a FastAPI/React microservice architecture.
 - **[rwth-seat-snatcher](https://github.com/Sahand-rdl/rwth-seat-snatcher)**: Selenium automation for RWTH library seat reservations. Ruthlessly practical.
@@ -63,4 +63,4 @@ Sahand is the name of an inactive volcano in northwestern Iran. It means strong,
 
 ---
 
-📍 Aachen, Germany · Sahand Rahmdel on [LinkedIn](https://www.linkedin.com/in/sahandrahmdel)
+📍 Aachen, Germany · Sahand Rahmdel
